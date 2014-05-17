@@ -8,8 +8,8 @@
 #### Enable relaxed sharing
 
 `Control Panel\Network and Internet\Network and Sharing Center\Advanced sharing settings`
-`All Networks` -> `File sharing connections` -> `Enable file sharing for devices that use 40- or 56-bit encryption`
-`All Networks` -> `Password protected sharing` -> `Turn off password protected sharing`
+* `All Networks` -> `File sharing connections` -> `Enable file sharing for devices that use 40- or 56-bit encryption`
+* `All Networks` -> `Password protected sharing` -> `Turn off password protected sharing`
 #### Install Far Manager
 ##### Install plugins:
 * Deep Compare
