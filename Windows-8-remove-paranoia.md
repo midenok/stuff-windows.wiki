@@ -13,14 +13,14 @@
 * Leave HomeGroup
 * Use user accounts and passwords to connect to other computers
 
+#### Disable Open File Security Warning
+
+Internet Options -> Security -> Internet -> Custom Level -> Launching applications and unsafe files -> Enable
+
 #### Install Far Manager
 ##### Install plugins:
 * Deep Compare
 * Description Editor
-
-#### Disable Open File Security Warning
-
-Internet Options -> Security -> Internet -> Custom Level -> Launching applications and unsafe files -> Enable
 
 #### Other settings
 * Turn off Recycle Bin
