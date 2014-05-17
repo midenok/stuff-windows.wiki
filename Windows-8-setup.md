@@ -3,6 +3,6 @@
 
 #### Turn off User Account Control
 `System and Security` -> `Action Center` -> `Change User Account Control Settings` -> `Never notify`
-Search bar: `UAC`
+######Search bar: `UAC`
 #### Other settings
 * Turn off Recycle Bin
