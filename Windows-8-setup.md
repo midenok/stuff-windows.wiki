@@ -26,4 +26,4 @@ Internet Options -> Security -> Internet -> Custom Level -> Launching applicatio
 
 #### Other settings
 * Turn off Recycle Bin
-* Enable [Quick Launch](http://www.eightforums.com/tutorials/5069-quick-launch-add-taskbar-windows-8-a.html)
+* [Enable Quick Launch](http://www.eightforums.com/tutorials/5069-quick-launch-add-taskbar-windows-8-a.html)
