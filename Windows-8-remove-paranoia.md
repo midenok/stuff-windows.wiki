@@ -22,5 +22,7 @@ Internet Options -> Security -> Internet -> Custom Level -> Launching applicatio
 * Deep Compare
 * Description Editor
 
+#### Install Classic Shell
+
 #### Other settings
 * Turn off Recycle Bin
