@@ -24,6 +24,8 @@ Internet Options -> Security -> Internet -> Custom Level -> Launching applicatio
 
 #### Install Classic Shell
 
+[Download](http://www.classicshell.net/downloads/)
+
 #### Cleanup after Windows Update
 ```
 dism /online /Cleanup-Image /StartComponentCleanup /ResetBase
