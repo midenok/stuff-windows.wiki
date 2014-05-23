@@ -24,6 +24,20 @@ Internet Options -> Security -> Internet -> Custom Level -> Launching applicatio
 
 #### Install Classic Shell
 
+#### Cleanup after Windows Update
+```
+dism /online /Cleanup-Image /StartComponentCleanup /ResetBase
+```
+
+#### Cleanup Service Pack
+```
+dism /online /Cleanup-Image /SpSuperseded /hidesp
+```
+
+#### Cleanup Temporary files
+```
+cleanmgr.exe
+```
 #### Other settings
 * Turn off Recycle Bin
 * [Enable Quick Launch](http://www.eightforums.com/tutorials/5069-quick-launch-add-taskbar-windows-8-a.html)
