@@ -30,6 +30,7 @@ Internet Options -> Security -> Internet -> Custom Level -> Launching applicatio
 ```
 dism /online /Cleanup-Image /StartComponentCleanup /ResetBase
 ```
+_Note: it shortened Windows dir from 17.4 GB and 96 403 files to 15.8 GB and 88 402 files._
 
 #### Cleanup Service Pack
 ```
