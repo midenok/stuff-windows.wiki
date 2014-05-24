@@ -30,6 +30,10 @@ Internet Options -> Security -> Internet -> Custom Level -> Launching applicatio
 
 [Download](http://www.softwareok.com/?Download=GetWindowText)
 
+#### Install Advanced Appearance Settings
+
+[Download](http://www.msfn.org/board/topic/163836-advanced-appearance-settings-for-windows-8/)
+
 #### Cleanup after Windows Update
 ```
 dism /online /Cleanup-Image /StartComponentCleanup /ResetBase
