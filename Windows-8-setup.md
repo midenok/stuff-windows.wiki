@@ -26,6 +26,10 @@ Internet Options -> Security -> Internet -> Custom Level -> Launching applicatio
 
 [Download](http://www.classicshell.net/downloads/)
 
+#### Install GetWindowText
+
+[Download](http://www.softwareok.com/?Download=GetWindowText)
+
 #### Cleanup after Windows Update
 ```
 dism /online /Cleanup-Image /StartComponentCleanup /ResetBase
