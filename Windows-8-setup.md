@@ -34,6 +34,10 @@ Internet Options -> Security -> Internet -> Custom Level -> Launching applicatio
 
 [Download](http://www.msfn.org/board/topic/163836-advanced-appearance-settings-for-windows-8/)
 
+#### Install WinDirStat
+
+[Download](http://www.fosshub.com/WinDirStat.html)
+
 #### Cleanup after Windows Update
 ```
 dism /online /Cleanup-Image /StartComponentCleanup /ResetBase
