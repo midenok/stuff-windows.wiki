@@ -38,6 +38,10 @@ Internet Options -> Security -> Internet -> Custom Level -> Launching applicatio
 
 [Download](http://www.fosshub.com/WinDirStat.html)
 
+#### Install ConEmu
+
+[Download](http://www.fosshub.com/ConEmu.html)
+
 #### Cleanup after Windows Update
 ```
 dism /online /Cleanup-Image /StartComponentCleanup /ResetBase
