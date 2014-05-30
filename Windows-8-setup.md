@@ -17,31 +17,6 @@
 
 Internet Options -> Security -> Internet -> Custom Level -> Launching applications and unsafe files -> Enable
 
-#### Install Far Manager
-##### Install plugins:
-* Deep Compare
-* Description Editor
-
-#### Install Classic Shell
-
-[Download](http://www.classicshell.net/downloads/)
-
-#### Install GetWindowText
-
-[Download](http://www.softwareok.com/?Download=GetWindowText)
-
-#### Install Advanced Appearance Settings
-
-[Download](http://www.msfn.org/board/topic/163836-advanced-appearance-settings-for-windows-8/)
-
-#### Install WinDirStat
-
-[Download](http://www.fosshub.com/WinDirStat.html)
-
-#### Install ConEmu
-
-[Download](http://www.fosshub.com/ConEmu.html)
-
 #### Cleanup after Windows Update
 ```
 dism /online /Cleanup-Image /StartComponentCleanup /ResetBase
@@ -60,3 +35,11 @@ cleanmgr.exe
 #### Other settings
 * Turn off Recycle Bin
 * [Enable Quick Launch](http://www.eightforums.com/tutorials/5069-quick-launch-add-taskbar-windows-8-a.html)
+
+#### Install software
+* [Far Manager](http://www.farmanager.com/download.php) ([Deep Compare](http://plugring.farmanager.com/plugin.php?pid=723), [Description Editor](http://plugring.farmanager.com/plugin.php?pid=10&l=en))
+* [ConEmu](http://www.fosshub.com/ConEmu.html)
+* [Classic Shell](http://www.classicshell.net/downloads/)
+* [GetWindowText](http://www.softwareok.com/?Download=GetWindowText)
+* [Advanced Appearance Settings](http://www.msfn.org/board/topic/163836-advanced-appearance-settings-for-windows-8/)
+* [WinDirStat](http://www.fosshub.com/WinDirStat.html)
