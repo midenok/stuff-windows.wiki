@@ -4,6 +4,7 @@
 #### Turn off User Account Control
 `System and Security` -> `Action Center` -> `Change User Account Control Settings` -> `Never notify`
 ###### Search bar: `UAC`
+* Set EnableLUA to 0
 
 #### Enable relaxed sharing
 
