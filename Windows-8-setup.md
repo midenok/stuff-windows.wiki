@@ -33,6 +33,10 @@ dism /online /Cleanup-Image /SpSuperseded /hidesp
 ```
 cleanmgr.exe
 ```
+#### Edit Send To
+```
+shell:sendto
+```
 #### Other settings
 * Turn off Recycle Bin
 * [Enable Quick Launch](http://www.eightforums.com/tutorials/5069-quick-launch-add-taskbar-windows-8-a.html)
