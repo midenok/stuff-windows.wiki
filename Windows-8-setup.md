@@ -33,6 +33,12 @@ dism /online /Cleanup-Image /SpSuperseded /hidesp
 ```
 cleanmgr.exe
 ```
+
+#### Fix issue with requiring dot in hostnames
+```
+ipconfig /flushdns && ipconfig /registerdns
+```
+
 #### Edit Send To
 ```
 shell:sendto
