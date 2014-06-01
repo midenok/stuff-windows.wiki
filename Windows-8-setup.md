@@ -39,6 +39,13 @@ cleanmgr.exe
 ipconfig /flushdns && ipconfig /registerdns
 ```
 
+#### Rebuild icon cache
+```
+ie4uinit.exe -ClearIconCache
+taskkill /IM explorer.exe /F
+DEL "%localappdata%\IconCache.db" /A
+shutdown /r /f /t 00
+```
 #### Edit Send To
 ```
 shell:sendto
