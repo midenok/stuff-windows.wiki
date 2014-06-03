@@ -57,8 +57,7 @@ shell:sendto
 #### Install software
 * [Far Manager](http://www.farmanager.com/download.php) ([Deep Compare](http://plugring.farmanager.com/plugin.php?pid=723), [Description Editor](http://plugring.farmanager.com/plugin.php?pid=10&l=en), [Hexitor](http://plugring.farmanager.com/plugin.php?pid=912&l=en))
 * [ConEmu](http://www.fosshub.com/ConEmu.html)
-* [Unxutils](http://unxutils.sourceforge.net/)
-* [win-bash](http://sourceforge.net/projects/win-bash/files/shell-complete/latest/)
+* [MinGW](http://sourceforge.net/projects/mingw/files/Installer/)
 * [Classic Shell](http://www.classicshell.net/downloads/)
 * [GetWindowText](http://www.softwareok.com/?Download=GetWindowText)
 * [Advanced Appearance Settings](http://www.msfn.org/board/topic/163836-advanced-appearance-settings-for-windows-8/)
