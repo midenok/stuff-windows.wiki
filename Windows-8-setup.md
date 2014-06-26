@@ -1,3 +1,8 @@
+#### Remove low disk space warning
+`HKEY_CURRENT_USER\Software\Microsoft\ Windows\CurrentVersion\Policies\Explorer`
+
+DWORD Value `NoLowDiscSpaceChecks = 1`
+
 #### Remove password on startup
 `netplwiz` -> `Users must enter a user name and password to use this computer`
 
