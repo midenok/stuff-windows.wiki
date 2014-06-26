@@ -3,6 +3,7 @@
 
 DWORD Value `NoLowDiscSpaceChecks = 1`
 
+[low_diskspace_warning.reg](https://raw.githubusercontent.com/midenok/windows/master/reg/low_diskspace_warning.reg)
 #### Remove password on startup
 `netplwiz` -> `Users must enter a user name and password to use this computer`
 
