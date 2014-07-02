@@ -68,6 +68,7 @@ shell:sendto
 * [GetWindowText](http://www.softwareok.com/?Download=GetWindowText)
 * [Advanced Appearance Settings](http://www.msfn.org/board/topic/163836-advanced-appearance-settings-for-windows-8/)
 * [WinDirStat](http://www.fosshub.com/WinDirStat.html)
+* [WinDump](https://www.winpcap.org/windump/install/default.htm)
 
 #### Install fonts: Droid Sans Mono, Source Code Pro
 [Download](http://www.1001fonts.com/monospaced+sans-serif-fonts.html)
