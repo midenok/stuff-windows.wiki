@@ -72,3 +72,7 @@ shell:sendto
 
 #### Install fonts: Droid Sans Mono, Source Code Pro
 [Download](http://www.1001fonts.com/monospaced+sans-serif-fonts.html)
+
+
+#### Disable auto-narrator
+http://www.dzhang.com/blog/2012/12/19/disabling-win-enter-narrator-hotkey-in-windows-8
