@@ -76,3 +76,8 @@ shell:sendto
 
 #### Disable auto-narrator
 http://www.dzhang.com/blog/2012/12/19/disabling-win-enter-narrator-hotkey-in-windows-8
+
+#### Prohibit System Volume Information on removable disks
+
+There is a group policy option to turn off this feature. Enable Computer Configuration \ Administrative Templates \ Windows Components \ Search \ Do not allow locations on removable drives to be added to libraries.
+
