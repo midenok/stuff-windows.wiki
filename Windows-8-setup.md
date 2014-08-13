@@ -92,3 +92,7 @@ Get-AppXProvisionedPackage -online | Remove-AppxProvisionedPackage –online
  Computer Configuration - > Administrative Templates - > Windows Components. Open the Store entry in the right-hand pane, and enable the Turn off the Store application setting.
 
 Stop WSStore service.
+
+#### Turn off AutoPlay
+
+Control Panel -> AutoPlay
