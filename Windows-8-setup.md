@@ -81,3 +81,9 @@ http://www.dzhang.com/blog/2012/12/19/disabling-win-enter-narrator-hotkey-in-win
 
 There is a group policy option to turn off this feature. Enable Computer Configuration \ Administrative Templates \ Windows Components \ Search \ Do not allow locations on removable drives to be added to libraries.
 
+#### Remove all Metro Apps
+
+```
+Get-AppxPackage -AllUsers | Remove-AppxPackage
+Get-AppXProvisionedPackage -online | Remove-AppxProvisionedPackage –online
+```
