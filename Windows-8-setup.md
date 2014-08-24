@@ -83,6 +83,7 @@ shell:sendto
 #### Install software
 * [Far Manager](http://www.farmanager.com/download.php) ([Deep Compare](http://plugring.farmanager.com/plugin.php?pid=723), [Description Editor](http://plugring.farmanager.com/plugin.php?pid=10&l=en), [Hexitor](http://plugring.farmanager.com/plugin.php?pid=912&l=en))
 * [ConEmu](http://www.fosshub.com/ConEmu.html)
+* [clink](http://mridgers.github.io/clink)
 * [MinGW](http://sourceforge.net/projects/mingw/files/Installer/)
 * [Classic Shell](http://www.classicshell.net/downloads/)
 * [GetWindowText](http://www.softwareok.com/?Download=GetWindowText)
