@@ -45,6 +45,13 @@ cleanmgr.exe
 ipconfig /flushdns && ipconfig /registerdns
 ```
 
+#### Fix issue with failed updates
+```
+SFC /scannow
+DISM.exe /Online /Cleanup-image /Scanhealth
+DISM.exe /Online /Cleanup-image /Restorehealth
+```
+
 #### Rebuild icon cache
 ```
 ie4uinit.exe -ClearIconCache
