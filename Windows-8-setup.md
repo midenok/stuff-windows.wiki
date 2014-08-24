@@ -48,8 +48,21 @@ ipconfig /flushdns && ipconfig /registerdns
 #### Fix issue with failed updates
 ```
 SFC /scannow
-DISM.exe /Online /Cleanup-image /Scanhealth
 DISM.exe /Online /Cleanup-image /Restorehealth
+```
+
+```
+/Cleanup-Image {/CheckHealth | /ScanHealth | /RestoreHealth}
+  Use /CheckHealth to check whether the image has been flagged as corrupted
+  by a failed process and whether the corruption can be repaired.
+  Use /ScanHealth to scan the image for component store corruption.
+  Use /RestoreHealth to scan the image for component store corruption, and
+  then perform repair operations automatically.
+  Use /Source with /RestoreHealth to specify the location of known good
+  versions of files that can be used for the repair. For more information on
+  specifying a source location, see
+  http://go.microsoft.com/fwlink/?LinkId=243077.
+  Use /LimitAccess to prevent DISM from contacting WU/WSUS.
 ```
 
 #### Rebuild icon cache
