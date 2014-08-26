@@ -102,6 +102,10 @@ http://www.dzhang.com/blog/2012/12/19/disabling-win-enter-narrator-hotkey-in-win
 
 `HKEY_CURRENT_USER\Control Panel\Accessibility\MessageDuration` set to 0
 
+#### Disable lock screen
+
+`HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\Personalization\NoLockScreen` (DWORD) = 1
+
 #### Prohibit System Volume Information on removable disks
 
 There is a group policy option to turn off this feature. Enable Computer Configuration \ Administrative Templates \ Windows Components \ Search \ Do not allow locations on removable drives to be added to libraries.
