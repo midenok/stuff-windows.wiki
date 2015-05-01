@@ -80,6 +80,11 @@ Control Panel -> AutoPlay
 Disable Windows Event Log service.
 It have some dependent services (see [here](http://www.tomshardware.co.uk/faq/id-2082872/disable-event-viewer-windows.html)).
 
+#### Optimize for SSD
+
+* http://www.back2gaming.com/guides/ssd-optimization-for-windows-8-and-8-1/
+* https://tweakhound.com/2013/11/02/windows-8-1-ssd-settings-etc/
+
 ## Maintenance procedure
 #### Cleanup after Windows Update
 ```
