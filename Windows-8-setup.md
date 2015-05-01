@@ -1,3 +1,4 @@
+## Setup procedure
 #### Remove low disk space warning
 `HKEY_CURRENT_USER\Software\Microsoft\ Windows\CurrentVersion\Policies\Explorer`
 
@@ -24,6 +25,57 @@ DWORD Value `NoLowDiscSpaceChecks = 1`
 
 Internet Options -> Security -> Internet -> Custom Level -> Launching applications and unsafe files -> Enable
 
+#### Other settings
+* Turn off Recycle Bin
+* [Enable Quick Launch](http://www.eightforums.com/tutorials/5069-quick-launch-add-taskbar-windows-8-a.html)
+
+#### Install software
+* [Far Manager](http://www.farmanager.com/download.php) ([Deep Compare](http://plugring.farmanager.com/plugin.php?pid=723), [Description Editor](http://plugring.farmanager.com/plugin.php?pid=10&l=en), [Hexitor](http://plugring.farmanager.com/plugin.php?pid=912&l=en))
+* [ConEmu](http://www.fosshub.com/ConEmu.html)
+* [clink](http://mridgers.github.io/clink)
+* [MinGW](http://sourceforge.net/projects/mingw/files/Installer/)
+* [Classic Shell](http://www.classicshell.net/downloads/)
+* [GetWindowText](http://www.softwareok.com/?Download=GetWindowText)
+* [Advanced Appearance Settings](http://www.msfn.org/board/topic/163836-advanced-appearance-settings-for-windows-8/)
+* [WinDirStat](http://www.fosshub.com/WinDirStat.html)
+* [WinDump](https://www.winpcap.org/windump/install/default.htm)
+
+#### Install fonts: Droid Sans Mono, Source Code Pro
+[Download](http://www.1001fonts.com/monospaced+sans-serif-fonts.html)
+
+
+#### Disable auto-narrator
+http://www.dzhang.com/blog/2012/12/19/disabling-win-enter-narrator-hotkey-in-windows-8
+
+#### Disable messages notifications
+
+`HKEY_CURRENT_USER\Control Panel\Accessibility\MessageDuration` set to 0
+
+#### Disable lock screen
+
+`HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\Personalization\NoLockScreen` (DWORD) = 1
+
+#### Prohibit System Volume Information on removable disks
+
+There is a group policy option to turn off this feature. Enable Computer Configuration \ Administrative Templates \ Windows Components \ Search \ Do not allow locations on removable drives to be added to libraries.
+
+#### Remove all Metro Apps
+
+```
+Get-AppxPackage -AllUsers | Remove-AppxPackage
+Get-AppXProvisionedPackage -online | Remove-AppxProvisionedPackage –online
+```
+
+#### Turn off windows store
+ Computer Configuration - > Administrative Templates - > Windows Components. Open the Store entry in the right-hand pane, and enable the Turn off the Store application setting.
+
+Stop WSStore service.
+
+#### Turn off AutoPlay
+
+Control Panel -> AutoPlay
+
+## Maintenance procedure
 #### Cleanup after Windows Update
 ```
 dism /online /Cleanup-Image /StartComponentCleanup /ResetBase
@@ -76,52 +128,3 @@ shutdown /r /f /t 00
 ```
 shell:sendto
 ```
-#### Other settings
-* Turn off Recycle Bin
-* [Enable Quick Launch](http://www.eightforums.com/tutorials/5069-quick-launch-add-taskbar-windows-8-a.html)
-
-#### Install software
-* [Far Manager](http://www.farmanager.com/download.php) ([Deep Compare](http://plugring.farmanager.com/plugin.php?pid=723), [Description Editor](http://plugring.farmanager.com/plugin.php?pid=10&l=en), [Hexitor](http://plugring.farmanager.com/plugin.php?pid=912&l=en))
-* [ConEmu](http://www.fosshub.com/ConEmu.html)
-* [clink](http://mridgers.github.io/clink)
-* [MinGW](http://sourceforge.net/projects/mingw/files/Installer/)
-* [Classic Shell](http://www.classicshell.net/downloads/)
-* [GetWindowText](http://www.softwareok.com/?Download=GetWindowText)
-* [Advanced Appearance Settings](http://www.msfn.org/board/topic/163836-advanced-appearance-settings-for-windows-8/)
-* [WinDirStat](http://www.fosshub.com/WinDirStat.html)
-* [WinDump](https://www.winpcap.org/windump/install/default.htm)
-
-#### Install fonts: Droid Sans Mono, Source Code Pro
-[Download](http://www.1001fonts.com/monospaced+sans-serif-fonts.html)
-
-
-#### Disable auto-narrator
-http://www.dzhang.com/blog/2012/12/19/disabling-win-enter-narrator-hotkey-in-windows-8
-
-#### Disable messages notifications
-
-`HKEY_CURRENT_USER\Control Panel\Accessibility\MessageDuration` set to 0
-
-#### Disable lock screen
-
-`HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\Personalization\NoLockScreen` (DWORD) = 1
-
-#### Prohibit System Volume Information on removable disks
-
-There is a group policy option to turn off this feature. Enable Computer Configuration \ Administrative Templates \ Windows Components \ Search \ Do not allow locations on removable drives to be added to libraries.
-
-#### Remove all Metro Apps
-
-```
-Get-AppxPackage -AllUsers | Remove-AppxPackage
-Get-AppXProvisionedPackage -online | Remove-AppxProvisionedPackage –online
-```
-
-#### Turn off windows store
- Computer Configuration - > Administrative Templates - > Windows Components. Open the Store entry in the right-hand pane, and enable the Turn off the Store application setting.
-
-Stop WSStore service.
-
-#### Turn off AutoPlay
-
-Control Panel -> AutoPlay
