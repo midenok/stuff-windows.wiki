@@ -37,6 +37,7 @@ Internet Options -> Security -> Internet -> Custom Level -> Launching applicatio
 * [Enable Quick Launch](http://www.eightforums.com/tutorials/5069-quick-launch-add-taskbar-windows-8-a.html)
 * Turn off Firewall
 * Turn off Security assistant
+* Show extensions in Explorer
 
 #### Install software
 * [Far Manager](http://www.farmanager.com/download.php) ([Deep Compare](http://plugring.farmanager.com/plugin.php?pid=723), [Description Editor](http://plugring.farmanager.com/plugin.php?pid=10&l=en), [Hexitor](http://plugring.farmanager.com/plugin.php?pid=912&l=en))
