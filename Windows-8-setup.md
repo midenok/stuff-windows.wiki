@@ -1,4 +1,8 @@
 ## Setup procedure
+#### Apply GPO policies
+* [machine.reg](https://raw.githubusercontent.com/midenok/windows/master/reg/gpo/machine.reg)
+* [user.reg](https://raw.githubusercontent.com/midenok/windows/master/reg/gpo/user.reg)
+
 #### Remove low disk space warning
 `HKEY_CURRENT_USER\Software\Microsoft\ Windows\CurrentVersion\Policies\Explorer`
 
