@@ -11,7 +11,7 @@ DWORD Value `NoLowDiscSpaceChecks = 1`
 #### Turn off User Account Control
 `System and Security` -> `Action Center` -> `Change User Account Control Settings` -> `Never notify`
 
-[More info](https://technet.microsoft.com/en-us/library/dd835564(v=ws.10).aspx)
+More info: [UAC Group Policy Settings and Registry Key Settings](https://technet.microsoft.com/en-us/library/dd835564(v=ws.10).aspx)
 
 ###### Search bar: `UAC`
 * Set EnableLUA to 0
