@@ -1,8 +1,4 @@
 ## Setup procedure
-#### Apply GPO policies
-* [machine.reg](https://raw.githubusercontent.com/midenok/windows/master/reg/gpo/machine.reg)
-* [user.reg](https://raw.githubusercontent.com/midenok/windows/master/reg/gpo/user.reg)
-
 #### Remove low disk space warning
 `HKEY_CURRENT_USER\Software\Microsoft\ Windows\CurrentVersion\Policies\Explorer`
 
@@ -38,6 +34,7 @@ Internet Options -> Security -> Internet -> Custom Level -> Launching applicatio
 * Turn off Firewall
 * Turn off Security assistant
 * Show extensions in Explorer
+* [Show hidden files](http://superuser.com/a/31659/376867)
 
 #### Install software
 * [Far Manager](http://www.farmanager.com/download.php) ([Deep Compare](http://plugring.farmanager.com/plugin.php?pid=723), [Description Editor](http://plugring.farmanager.com/plugin.php?pid=10&l=en), [Hexitor](http://plugring.farmanager.com/plugin.php?pid=912&l=en))
