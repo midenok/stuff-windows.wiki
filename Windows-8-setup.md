@@ -151,3 +151,9 @@ shutdown /r /f /t 00
 ```
 shell:sendto
 ```
+
+#### Tips
+Update group policy
+```
+GPUPDATE /force
+```
