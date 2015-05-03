@@ -13,6 +13,22 @@ DWORD Value `NoLowDiscSpaceChecks = 1`
 
 [low_diskspace_warning.reg](https://raw.githubusercontent.com/midenok/windows/master/reg/low_diskspace_warning.reg)
 
+#### Apply group policy
+##### Prohibit System Volume Information on removable disks
+
+Enables: Computer Configuration \ Administrative Templates \ Windows Components \ Search \ Do not allow locations on removable drives to be added to libraries.
+
+##### Disable Open File Security Warning
+
+Also: Internet Options -> Security -> Internet -> Custom Level -> Launching applications and unsafe files -> 
+Enable
+
+##### More
+* Turn off Recycle Bin
+* [Enable Quick Launch](http://www.eightforums.com/tutorials/5069-quick-launch-add-taskbar-windows-8-a.html)
+* Turn off Firewall (FIXME)
+* Turn off Security assistant
+
 #### Remove password on startup
 `netplwiz` -> `Users must enter a user name and password to use this computer`
 
@@ -32,15 +48,7 @@ More info: [UAC Group Policy Settings and Registry Key Settings](https://technet
 * Leave HomeGroup
 * Use user accounts and passwords to connect to other computers
 
-#### Disable Open File Security Warning
-
-Internet Options -> Security -> Internet -> Custom Level -> Launching applications and unsafe files -> Enable
-
 #### Other settings
-* Turn off Recycle Bin
-* [Enable Quick Launch](http://www.eightforums.com/tutorials/5069-quick-launch-add-taskbar-windows-8-a.html)
-* Turn off Firewall
-* Turn off Security assistant
 
 #### Install software
 * [Far Manager](http://www.farmanager.com/download.php) ([Deep Compare](http://plugring.farmanager.com/plugin.php?pid=723), [Description Editor](http://plugring.farmanager.com/plugin.php?pid=10&l=en), [Hexitor](http://plugring.farmanager.com/plugin.php?pid=912&l=en))
@@ -70,10 +78,6 @@ http://www.dzhang.com/blog/2012/12/19/disabling-win-enter-narrator-hotkey-in-win
 #### Disable lock screen
 
 `HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\Personalization\NoLockScreen` (DWORD) = 1
-
-#### Prohibit System Volume Information on removable disks
-
-There is a group policy option to turn off this feature. Enable Computer Configuration \ Administrative Templates \ Windows Components \ Search \ Do not allow locations on removable drives to be added to libraries.
 
 #### Remove all Metro Apps
 
