@@ -171,3 +171,5 @@ secedit /export /cfg output.inf
 ##### Object locations
 * Local Group Policy: `%systemroot%\system32\grouppolicy`
 * Local Security Policy: `%systemroot%\Security\Database\secedit.sdb`
+
+**Warning**: `secedit.sdb` is not used as local security policy. The values are stored directly in registry! Which registry branches correspond to LSP is defined in `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\SecEdit\Reg Values`.
