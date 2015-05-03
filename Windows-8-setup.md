@@ -164,3 +164,6 @@ Update group policy
 ```
 GPUPDATE /force
 ```
+##### Object locations
+* Local Group Policy: `%systemroot%\system32\grouppolicy`
+* Local Security Policy: `%systemroot%\Security\Database\secedit.sdb`
