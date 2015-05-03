@@ -1,10 +1,18 @@
 ## Setup procedure
+#### Apply Explorer settings
+[explorer_settings.reg](https://raw.githubusercontent.com/midenok/windows/master/reg/explorer_settings.reg)
+
+* Show file extensions
+* [Show hidden files](http://superuser.com/a/31659/376867)
+* More...
+
 #### Remove low disk space warning
 `HKEY_CURRENT_USER\Software\Microsoft\ Windows\CurrentVersion\Policies\Explorer`
 
 DWORD Value `NoLowDiscSpaceChecks = 1`
 
 [low_diskspace_warning.reg](https://raw.githubusercontent.com/midenok/windows/master/reg/low_diskspace_warning.reg)
+
 #### Remove password on startup
 `netplwiz` -> `Users must enter a user name and password to use this computer`
 
@@ -33,8 +41,6 @@ Internet Options -> Security -> Internet -> Custom Level -> Launching applicatio
 * [Enable Quick Launch](http://www.eightforums.com/tutorials/5069-quick-launch-add-taskbar-windows-8-a.html)
 * Turn off Firewall
 * Turn off Security assistant
-* Show extensions in Explorer
-* [Show hidden files](http://superuser.com/a/31659/376867)
 
 #### Install software
 * [Far Manager](http://www.farmanager.com/download.php) ([Deep Compare](http://plugring.farmanager.com/plugin.php?pid=723), [Description Editor](http://plugring.farmanager.com/plugin.php?pid=10&l=en), [Hexitor](http://plugring.farmanager.com/plugin.php?pid=912&l=en))
