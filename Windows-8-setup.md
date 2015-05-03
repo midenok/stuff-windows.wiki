@@ -164,6 +164,10 @@ Update group policy
 ```
 GPUPDATE /force
 ```
+Export security policy
+```
+secedit /export /cfg output.inf
+```
 ##### Object locations
 * Local Group Policy: `%systemroot%\system32\grouppolicy`
 * Local Security Policy: `%systemroot%\Security\Database\secedit.sdb`
