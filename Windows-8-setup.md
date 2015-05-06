@@ -28,6 +28,9 @@ Enable
 * [Enable Quick Launch](http://www.eightforums.com/tutorials/5069-quick-launch-add-taskbar-windows-8-a.html)
 * Turn off Firewall (FIXME)
 * Turn off Security assistant
+* Turn off DEP (FIXME)
+* Turn off Remote Assistance (System Properties/Remote)
+* Turn on Remote Desktop
 
 #### Remove password on startup
 `netplwiz` -> `Users must enter a user name and password to use this computer`
