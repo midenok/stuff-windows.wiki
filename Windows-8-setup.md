@@ -32,6 +32,10 @@ Enable
 #### Remove password on startup
 `netplwiz` -> `Users must enter a user name and password to use this computer`
 
+#### Don't require password on wakeup
+
+Control Panel\Hardware and Sound\Power Options\System Settings
+
 #### Turn off User Account Control
 `System and Security` -> `Action Center` -> `Change User Account Control Settings` -> `Never notify`
 
