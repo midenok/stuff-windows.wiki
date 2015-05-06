@@ -1,14 +1,14 @@
-#### Disconnect RDP
+###### Disconnect RDP
 ```
 %windir%\system32\tscon.exe %sessionname% /dest:console
 ```
 
-#### Reboot
+###### Reboot
 ```
 %windir%\System32\shutdown.exe -r -t 00
 ```
 
-#### Shutdown
+###### Shutdown
 ```
 %windir%\System32\shutdown.exe -s -t 00
 ```
