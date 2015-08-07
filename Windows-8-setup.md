@@ -112,6 +112,13 @@ It have some dependent services (see [here](http://www.tomshardware.co.uk/faq/id
 * http://www.back2gaming.com/guides/ssd-optimization-for-windows-8-and-8-1/
 * https://tweakhound.com/2013/11/02/windows-8-1-ssd-settings-etc/
 
+### Set TCP settings
+
+[Reference](https://technet.microsoft.com/en-us/library/cc739819(WS.10).aspx)
+HKEY_LOCAL_MACHINE \SYSTEM \CurrentControlSet \Services \Tcpip \Parameters
+TcpInitialRTT DWORD 1
+TcpMaxConnectRetransmissions DWORD 2
+
 ## Maintenance procedure
 #### Cleanup after Windows Update
 ```
