@@ -187,3 +187,11 @@ secedit /export /cfg output.inf
 * Local Security Policy: `%systemroot%\Security\Database\secedit.sdb`
 
 **Warning**: `secedit.sdb` is not used as local security policy. The values are stored directly in registry! Which registry branches correspond to LSP is defined in `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\SecEdit\Reg Values`. Use `secedit /configure` to apply new local security policy.
+
+### Setup preparation
+* Windows USB/DVD Download Tool successfully creates bootable flash drive from setup ISO even there when WinSetupFromUsb fails.
+* Windows 8 refuses to install on GPT if there are legacy option enabled in firmware (even if priority is UEFI). This is impassable if it is needed to install from flash drive to GPT disk!
+
+### Some repairs
+* [HOW TO: Use the Diskpart.efi Utility to Create a GUID Partition Table Partition on a Raw Disk in Windows](https://support.microsoft.com/en-us/kb/297800)
+* [How to repair the EFI Bootloader in Windows 8](http://www.fixedbyvonnie.com/2013/12/how-to-repair-the-efi-bootloader-in-windows-8/)
