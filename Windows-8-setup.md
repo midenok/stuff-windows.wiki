@@ -195,3 +195,30 @@ secedit /export /cfg output.inf
 ### Some repairs
 * [HOW TO: Use the Diskpart.efi Utility to Create a GUID Partition Table Partition on a Raw Disk in Windows](https://support.microsoft.com/en-us/kb/297800)
 * [How to repair the EFI Bootloader in Windows 8](http://www.fixedbyvonnie.com/2013/12/how-to-repair-the-efi-bootloader-in-windows-8/)
+
+```
+diskpart
+select disk X
+create part efi size=102
+create part msr size=31
+```
+You may need also specify `offset` parameter if there some partitions already exist. Note, that `size` is specified in megabytes and `offset` is specified in bytes!
+
+Now you need to format efi (still in diskpart):
+```
+select part Y
+format fs=fat32 quick
+assign letter=b
+exit
+```
+
+Now you need to fill efi with sensible data:
+```
+bcdboot C:\Windows /s B: /f ALL
+bootrec /fixboot
+```
+
+And some precaution (in case you may want to boot as legacy):
+```
+bootrec /fixmbr
+```
