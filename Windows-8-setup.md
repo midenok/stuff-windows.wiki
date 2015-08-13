@@ -193,6 +193,8 @@ secedit /export /cfg output.inf
 * Windows 8 refuses to install on GPT if there are legacy option enabled in firmware (even if priority is UEFI). This is impassable if it is needed to install from flash drive to GPT disk!
 
 ### Some repairs
+#### Recreate EFI and recover boot
+
 * [HOW TO: Use the Diskpart.efi Utility to Create a GUID Partition Table Partition on a Raw Disk in Windows](https://support.microsoft.com/en-us/kb/297800)
 * [How to repair the EFI Bootloader in Windows 8](http://www.fixedbyvonnie.com/2013/12/how-to-repair-the-efi-bootloader-in-windows-8/)
 
