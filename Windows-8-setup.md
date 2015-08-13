@@ -200,9 +200,11 @@ secedit /export /cfg output.inf
 diskpart
 select disk X
 create part efi size=102
-create part msr size=31
+create part msr size=32
 ```
 You may alsy need to specify `offset` parameter if there are already some partitions. Note, that `size` is specified in megabytes and `offset` is specified in bytes!
+
+Actually, msr should be from 32 to 128 megabytes.
 
 Now you need to format efi (still in diskpart):
 ```
