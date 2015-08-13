@@ -202,7 +202,7 @@ select disk X
 create part efi size=102
 create part msr size=31
 ```
-You may need also specify `offset` parameter if there some partitions already exist. Note, that `size` is specified in megabytes and `offset` is specified in bytes!
+You may alsy need to specify `offset` parameter if there are already some partitions. Note, that `size` is specified in megabytes and `offset` is specified in bytes!
 
 Now you need to format efi (still in diskpart):
 ```
