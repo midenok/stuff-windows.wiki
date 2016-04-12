@@ -119,6 +119,12 @@ It have some dependent services (see [here](http://www.tomshardware.co.uk/faq/id
 * TcpInitialRTT DWORD 1
 * TcpMaxConnectRetransmissions DWORD 2
 
+### Change Network Location
+Run secpol.msc:
+```
+Network List Manager Policies -> (Network name) -> Network Location
+```
+
 ## Maintenance procedure
 #### Cleanup after Windows Update
 ```
