@@ -21,6 +21,25 @@ switch_lang(from, to)
     }
 }
 
+^Shift::
+    switch_lang(en, ru)
+    state := 1
+    return
+
+!Shift::
+    switch_lang(jp, ru)
+    return
+
+!CapsLock::
+    PostMessage 0x50, 0, %jp%,, A
+    return
+
+!`::
+    PostMessage 0x50, 0, %jp%,, A
+    return
+
+; Switch system date to some predefined date and back by pressing F1
+
 split_time(ts)
 {
   RegexMatch(ts, "O)(\d{4})(\d\d)(\d\d)(\d\d)(\d\d)(\d\d)", match)
@@ -46,23 +65,6 @@ set_time(year=1601, month=1, day=1, hour=0, minute=0, second=0, millisecond=0)
   ,Numput(millisecond, newtime, 14, "short")  ;Millisecond (0-999)
   DllCall("SetLocalTime", "ptr", &newtime)
 }
-
-^Shift::
-    switch_lang(en, ru)
-    state := 1
-    return
-
-!Shift::
-    switch_lang(jp, ru)
-    return
-
-!CapsLock::
-    PostMessage 0x50, 0, %jp%,, A
-    return
-
-!`::
-    PostMessage 0x50, 0, %jp%,, A
-    return
 
 past := 0
 F1::
