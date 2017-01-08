@@ -55,7 +55,7 @@ More info: [UAC Group Policy Settings and Registry Key Settings](https://technet
 * Leave HomeGroup
 * Use user accounts and passwords to connect to other computers
 
-#### Other settings
+## Other settings
 
 #### Install software
 * [Far Manager](http://www.farmanager.com/download.php) ([Deep Compare](http://plugring.farmanager.com/plugin.php?pid=723), [Description Editor](http://plugring.farmanager.com/plugin.php?pid=10&l=en), [Hexitor](http://plugring.farmanager.com/plugin.php?pid=912&l=en))
