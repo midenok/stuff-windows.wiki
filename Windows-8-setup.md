@@ -81,12 +81,12 @@ More info: [UAC Group Policy Settings and Registry Key Settings](https://technet
 #### Disable messages notifications
 
 `HKEY_CURRENT_USER\Control Panel\Accessibility\MessageDuration` set to 0
-[disable_messages.reg](https://raw.githubusercontent.com/midenok/stuff-windows/master/reg/disable_messages.reg)
+* [disable_messages.reg](https://raw.githubusercontent.com/midenok/stuff-windows/master/reg/disable_messages.reg)
 
 #### Disable lock screen
 
 `HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\Personalization\NoLockScreen` (DWORD) = 1
-[no_lock_screen.reg](https://raw.githubusercontent.com/midenok/stuff-windows/master/reg/no_lock_screen.reg)
+* [no_lock_screen.reg](https://raw.githubusercontent.com/midenok/stuff-windows/master/reg/no_lock_screen.reg)
 
 #### Remove all Metro Apps
 
