@@ -76,7 +76,7 @@ More info: [UAC Group Policy Settings and Registry Key Settings](https://technet
 
 
 #### Disable auto-narrator
-http://www.dzhang.com/blog/2012/12/19/disabling-win-enter-narrator-hotkey-in-windows-8
+[DisableNarrator.reg](https://raw.githubusercontent.com/midenok/stuff-windows/master/reg/DisableNarrator.reg) [(Source)](http://www.dzhang.com/blog/2012/12/19/disabling-win-enter-narrator-hotkey-in-windows-8)
 
 #### Disable messages notifications
 
