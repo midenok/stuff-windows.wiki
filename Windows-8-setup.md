@@ -44,8 +44,7 @@ Control Panel\Hardware and Sound\Power Options\System Settings
 
 More info: [UAC Group Policy Settings and Registry Key Settings](https://technet.microsoft.com/en-us/library/dd835564(v=ws.10).aspx)
 
-###### Search bar: `UAC`
-* Set EnableLUA to 0
+* Set EnableLUA to 0: [disable_lua.reg](https://raw.githubusercontent.com/midenok/stuff-windows/master/reg/disable_lua.reg)
 
 #### Enable relaxed sharing
 
