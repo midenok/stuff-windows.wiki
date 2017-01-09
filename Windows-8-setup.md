@@ -88,7 +88,7 @@ More info: [UAC Group Policy Settings and Registry Key Settings](https://technet
 * [no_lock_screen.reg](https://raw.githubusercontent.com/midenok/stuff-windows/master/reg/no_lock_screen.reg)
 
 #### Remove all Metro Apps
-
+In powershell (run as administrator):
 ```
 Get-AppxPackage -AllUsers | Remove-AppxPackage
 Get-AppXProvisionedPackage -online | Remove-AppxProvisionedPackage –online
