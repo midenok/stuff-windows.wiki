@@ -108,6 +108,12 @@ Control Panel -> AutoPlay
 Disable Windows Event Log service.
 It have some dependent services (see [here](http://www.tomshardware.co.uk/faq/id-2082872/disable-event-viewer-windows.html)).
 
+#### Disable OneDrive
+
+1. Open gpedit.msc, Local computer policy->Administrative Templates->Windows Components-> OneDrive.
+2. Set the first option "Save documents to OneDrive by default" from "Not configured" to "Disabled".
+3. Set the second option" Prevent the usage of OneDrive for file storage" to "Enabled".
+
 #### Optimize for SSD
 
 * http://www.back2gaming.com/guides/ssd-optimization-for-windows-8-and-8-1/
