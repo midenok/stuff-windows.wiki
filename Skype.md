@@ -1,3 +1,6 @@
+### Best version
+6.21.0.104
+
 ### Stop update notifications
 ```
 sc delete SkypeUpdate
