@@ -119,6 +119,12 @@ It have some dependent services (see [here](http://www.tomshardware.co.uk/faq/id
 * http://www.back2gaming.com/guides/ssd-optimization-for-windows-8-and-8-1/
 * https://tweakhound.com/2013/11/02/windows-8-1-ssd-settings-etc/
 
+#### Disable Low memory message box
+gpedit.msc
+
+1. Computer Configuration->Administrative Templates->System->Troubleshooting and Diagnostics->Windows Resource Exhaustion Detection and Resolution
+2. Scenario Execution Level: **disabled**
+
 ### Set TCP settings
 
 * [Reference](https://technet.microsoft.com/en-us/library/cc739819(WS.10).aspx)
