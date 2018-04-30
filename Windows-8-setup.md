@@ -245,3 +245,5 @@ And some precaution (in case you may want to boot as legacy):
 ```
 bootrec /fixmbr
 ```
+### More
+https://www.computerhope.com/issues/ch001061.htm
