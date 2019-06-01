@@ -9,6 +9,13 @@ Enables: Computer Configuration \ Administrative Templates \ Windows Components 
 Also: Internet Options -> Security -> Internet -> Custom Level -> Launching applications and unsafe files -> 
 Enable
 
+##### Disable caching of thumbnails
+
+User Configuration -> Administrative Templates -> Windows Components -> File explorer
+
+* Turn off caching of thumbnail pictures
+* Turn off the caching of thumbnails in hidden thumbs.db files
+
 ##### More
 * Turn off Recycle Bin
 * [Enable Quick Launch](http://www.eightforums.com/tutorials/5069-quick-launch-add-taskbar-windows-8-a.html)
