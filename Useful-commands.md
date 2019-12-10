@@ -17,3 +17,11 @@
 ```
 rundll32 user32.dll,MessageBeep
 ```
+
+#### Wifi profile
+```
+netsh wlan show profile name="<NETWORK SSID>" key=clear
+netsh wlan export profile interface=wi-fi key=clear folder=c:\
+netsh wlan add profile interface=filename=c:\interface-essid.xml
+netsh wlan export profile interface=* key=clear folder=c:\
+```
