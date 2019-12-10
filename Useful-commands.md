@@ -22,6 +22,7 @@ rundll32 user32.dll,MessageBeep
 ```
 netsh wlan show profile name="<NETWORK SSID>" key=clear
 netsh wlan export profile interface=wi-fi key=clear folder=c:\
-netsh wlan add profile interface=filename=c:\interface-essid.xml
+netsh wlan add profile interface=wi-fi filename=c:\interface-essid.xml
 netsh wlan export profile interface=* key=clear folder=c:\
 ```
+Notes: to be able to import password correctly export in "clear" key mode.
