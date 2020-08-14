@@ -24,12 +24,12 @@ KB3050265   ->   "Update" for Windows Update on Win 7
 KB3050267   ->   "Update" for Windows Update on Win 8.1
 KB3075851   ->   "Update" for Windows Update on Win 7 and Svr 2008 R2
 KB2902907   ->   "MS Security Essentials/Windows Defender", no details
-KB3046480   ->   When upgrading Win 7 or 8, determines .Net 1.1 migration
 KB3083324   ->   "Update" for Windows Update on Win 7 and Svr 2008 R2
 KB3083325   ->   "Update" for Windows Update on Win 8.1 and Svr 2012 R2
 KB3083710   ->   "Update" for Windows Update on Win 7 and Svr 2008 R2
 KB3083711   ->   "Update" for Windows Update on Win 8.1 and Svr 2012 R2
 KB3112336   ->   "Update" for Windows Update on Win 8.1 and Svr 2012 R2
+KB3123862   ->   Updated capabilities to upgrade Windows 8.1 and Windows 7
 
-KB3123862 (Updated capabilities to upgrade Windows 8.1 and Windows 7)
+KB3046480   ->   When upgrading Win 7 or 8, determines .Net 1.1 migration  (NTLite installed)
 ```
