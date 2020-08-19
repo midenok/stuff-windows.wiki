@@ -3,10 +3,7 @@ choco feature enable -n allowGlobalConfirmation
 ```
 ```
 autohotkey.portable
-chocolatey
-chocolatey-core.extension
 chocolatey-dotnetfx.extension
-chocolatey-windowsupdate.extension
 Cygwin
 directx
 explorer-show-all-folders
@@ -15,10 +12,7 @@ furmark
 gpu-z
 junction
 kate
-KB2919355
-KB2919442
 KB2999226
-KB3033929
 KB3035131
 kdiff3
 netfx-4.8
@@ -28,14 +22,6 @@ procexp
 procmon
 superorca
 vcredist-all
-vcredist140
-vcredist2005
-vcredist2008
-vcredist2010
-vcredist2012
-vcredist2013
-vcredist2015
-vcredist2017
 VS2010SDK
 windirstat
 windows-sdk-8.1
