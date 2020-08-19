@@ -1,4 +1,7 @@
 ```
+choco feature enable -n allowGlobalConfirmation
+```
+```
 autohotkey.portable
 chocolatey
 chocolatey-core.extension
