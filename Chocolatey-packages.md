@@ -12,8 +12,6 @@ furmark
 gpu-z
 junction
 kate
-KB2999226
-KB3035131
 kdiff3
 netfx-4.8
 netfx-4.8-devpack
