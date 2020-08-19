@@ -1,5 +1,5 @@
 ```
- autohotkey.portable
+autohotkey.portable
 chocolatey
 chocolatey-core.extension
 chocolatey-dotnetfx.extension
