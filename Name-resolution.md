@@ -1,0 +1,7 @@
+| **Discovery Protocol** | **Transport Protocol**          | **Uses Multicast** | **Works Without Multicast** | **Windows Service**                | **Protocol Item in Adapter Settings** |
+|------------------------|---------------------------------|---------------------|------------------------------|-------------------------------------|---------------------------------------|
+| Link-Local Multicast Name Resolution (LLMNR) | UDP (User Datagram Protocol) | ✔️                   | ✔️                           | DNS Client (DNSCache)              | Internet Protocol Version 4 (TCP/IPv4) |
+| Simple Service Discovery Protocol (SSDP)      | UDP (User Datagram Protocol) | ✔️                   | ✔️                           | SSDP Discovery Service              | Internet Protocol Version 4 (TCP/IPv4) |
+| Multicast DNS (mDNS)                          | UDP (User Datagram Protocol) | ✔️                   | ✔️                           | mDNS Responder (part of DNS Client)| Internet Protocol Version 4 (TCP/IPv4) |
+| Web Services Dynamic Discovery (WS-Discovery) | UDP (User Datagram Protocol) and SOAP over HTTP | ✔️                   | ✔️                           | WS-Discovery Service                | Internet Protocol Version 4 (TCP/IPv4) |
+| NetBIOS Name Service (NBNS)                   | UDP (User Datagram Protocol) | ❌                   | ✔️                           | NetBIOS over TCP/IP Service         | NetBIOS over TCP/IP                    |
