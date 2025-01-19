@@ -55,6 +55,10 @@ Control Panel\Hardware and Sound\Power Options\System Settings
 * [RegFromApp](http://www.nirsoft.net/utils/reg_file_from_application.html)
 * Registry Workshop
 * [Virtual Engine Toolkit](http://virtualengine.co.uk/vet/) (convert .pol to .reg)
+* [Notepad replacer](https://www.binaryfortress.com/NotepadReplacer/Download/)
+* Chocolatey
+* Notepad++
+* Kate
 
 #### Install fonts: Droid Sans Mono, Source Code Pro
 [Download](http://www.1001fonts.com/monospaced+sans-serif-fonts.html)
