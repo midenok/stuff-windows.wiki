@@ -59,6 +59,7 @@ Control Panel\Hardware and Sound\Power Options\System Settings
 * Chocolatey
 * Notepad++
 * Kate
+* Cygwin
 
 #### Install fonts: Droid Sans Mono, Source Code Pro
 [Download](http://www.1001fonts.com/monospaced+sans-serif-fonts.html)
