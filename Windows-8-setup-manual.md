@@ -167,13 +167,17 @@ shell:sendto
 ```
 icacls C:\ /grant "Все":R /inheritance:e /C /Q
 ```
-or universally
+or universally:
 ```
 icacls C:\ /grant "*S-1-1-0":R /inheritance:e /C /Q
 ```
 very slow:
 ```
 icacls C:\ /grant "*S-1-1-0":R /T /C /Q
+```
+or in PowerShell in parallel:
+```
+1..8 | % { Start-Job { icacls "C:\users\$($_)" /grant "*S-1-1-0":R /T /C /Q /inheritance:e } }
 ```
 
 icacls Permission Types
