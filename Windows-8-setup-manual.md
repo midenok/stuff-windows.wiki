@@ -163,6 +163,41 @@ shutdown /r /f /t 00
 shell:sendto
 ```
 
+#### NTFS quick read permission
+```
+icacls C:\ /grant "Все":R /inheritance:e /C /Q
+```
+or universally
+```
+icacls C:\ /grant "*S-1-1-0":R /inheritance:e /C /Q
+```
+very slow:
+```
+icacls C:\ /grant "*S-1-1-0":R /T /C /Q
+```
+
+icacls Permission Types
+
+| Permission     | Syntax | Description                      | Typical Inheritance |
+|----------------|--------|----------------------------------|---------------------|
+| Full Control   | `:F`   | Full r/w/d/permissions control   | `(OI)(CI)`         |
+| Modify         | `:M`   | Read/write/delete files/folders  | `(OI)(CI)`         |
+| Read & Execute | `:RX`  | Read + execute programs          | `(OI)(CI)`         |
+| Read           | `:R`   | Read files + list folders        | `(OI)(CI)`         |
+| Write          | `:W`   | Create/modify files              | `(OI)(CI)`         |
+| Execute        | `:X`   | Execute files only               | `(OI)(CI)`         |
+
+Inheritance Flags
+
+| Flag  | Meaning                      |
+|-------|------------------------------|
+| `(OI)`| Object Inherit (files)       |
+| `(CI)`| Container Inherit (folders)  |
+| `(IO)`| Inherit Only (children only) |
+| `(NP)`| No Propagate Inherit         |
+| `(I)` | Inherited (read-only flag)   |
+
+
 #### Tips
 Update group policy
 ```
